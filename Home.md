@@ -19,3 +19,15 @@ Exceções e threads
 Multiprocessamento
 ## aula9
 Sincronização e comunicação entre processos
+## aula10
+Internet e programação com sockets
+## aula11
+Desenvolvimento web com Flask
+## aula12
+Desenvolvimento web com Flask (continuação)
+## aula13
+Princípios para OO design
+## aula14
+Design patterns
+## aula15
+Design patterns (continuação)
